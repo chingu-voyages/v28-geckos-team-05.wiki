@@ -1,5 +1,8 @@
 Welcome to the v28-geckos-team-05 wiki!
 
+Wireframes of the app:   
+https://marvelapp.com/project/5518869
+
 
 Color palette
 https://coolors.co/223843-eff1f3-dbd3d8-dcc1ab-286d6a
