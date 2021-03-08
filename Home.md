@@ -4,7 +4,7 @@ Wireframes of the app:
 https://marvelapp.com/project/5518869
 
 
-Color palette
+Color palette   
 https://coolors.co/223843-eff1f3-dbd3d8-dcc1ab-286d6a
 
 
